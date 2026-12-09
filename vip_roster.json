@@ -1,42 +1,42 @@
 {
   "schemaVersion": 3,
-  "revision": 1,
-  "globalTitle": "",
+  "revision": 2,
+  "globalTitle": "VIP",
   "players": [
     {
       "displayName": "MA-01",
       "badge": 1,
-      "title": "",
+      "title": "开发者",
       "expiresAt": 0
     },
     {
       "displayName": "小子墨吖",
       "badge": 1,
-      "title": "",
+      "title": "开发者",
       "expiresAt": 0
     },
     {
       "displayName": "Cheese ≻v≺",
       "badge": 1,
-      "title": "",
+      "title": "开发者",
       "expiresAt": 0
     },
     {
       "displayName": "小鳥 游六花",
       "badge": 1,
-      "title": "",
+      "title": "天使长/前台",
       "expiresAt": 0
     },
     {
       "displayName": "是玖璃呀",
       "badge": 1,
-      "title": "",
+      "title": "花魁考官",
       "expiresAt": 0
     },
     {
       "displayName": "艾拉贝尔ElaBlade",
       "badge": 1,
-      "title": "",
+      "title": "社长",
       "expiresAt": 0
     }
   ]
